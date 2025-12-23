@@ -2,16 +2,10 @@
 import { GoogleGenAI, Type } from "@google/genai";
 import { PersonalityReport, Song } from "../types";
 
-const getApiKey = () => {
-  try {
-    return (window as any).process?.env?.API_KEY || "";
-  } catch {
-    return "";
-  }
-};
+
 
 export const getGeminiClient = () => {
-  const apiKey = getApiKey();
+  const apiKey = 'AIzaSyCw_OfqRSgWzh9zWtbC_WIH_YWRY6oaOzQ'
   return new GoogleGenAI({ apiKey });
 };
 
